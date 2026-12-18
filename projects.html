@@ -1,73 +1,248 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>My Projects | Jamaica</title>
+    <title>My Portfolio | Jamaica</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <!-- Navigation -->
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="skills.html">Skills</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Jamaica<span>.</span></h2>
 
-    <!-- Projects Section -->
-    <main class="container">
-        <section>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Portfolio Introduction -->
+        <section class="section">
 
             <div class="section-title">
                 <p>MY WORK AND ACTIVITIES</p>
-                <h2>My Projects</h2>
+                <h2>My Portfolio</h2>
             </div>
 
-            <p>Here are some school and personal projects I have worked on.</p>
+            <p style="text-align:center; margin-bottom:40px;">
+                Welcome to my portfolio! Here are some of my school
+                activities and personal projects that showcase
+                my learning and experiences as an IT student.
+            </p>
 
-            <!-- Project 1 -->
-            <div class="card">
-                <h2>Computer Repair Job Scheduler</h2>
-                <p>
-                    A Java application designed to organize computer repair
-                    jobs, manage customer information, and track repair status.
-                </p>
-
-                <a href="https://github.com/villanosajamaica-cyber/Computer-Repair-Job-Scheduler"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="project-btn">
-                    View on GitHub
-                </a>
+            <!-- IT24A Projects -->
+            <div class="section-title">
+                <p>MY WEB DEVELOPMENT ACTIVITIES</p>
+                <h2>IT24A Projects</h2>
             </div>
 
-            <!-- Project 2 -->
-            <div class="card">
-                <h2>Campus Information System</h2>
-                <p>
-                    A school project that presents campus information
-                    through a simple and organized website.
-                </p>
+            <p style="text-align:center; margin-bottom:40px;">
+                These are my individual web development projects
+                created as part of my IT24A activities.
+                Each project showcases my learning and experience
+                in HTML, CSS, JavaScript, and web development.
+            </p>
 
-                <span class="project-status">In Progress</span>
-            </div>
+            <div class="projects-container">
 
-            <!-- Project 3 -->
-            <div class="card">
-                <h2>Personal Portfolio</h2>
-                <p>
-                    A personal website that introduces me, my skills,
-                    interests, and projects using HTML and CSS.
-                </p>
+                <!-- Project 1: To-Do List -->
+                <div class="project-card">
+
+                    <div class="project-icon">01</div>
+
+                    <h3>To-Do List</h3>
+
+                    <p>
+                        A simple task management application that allows
+                        users to add, organize, and manage their daily tasks.
+                    </p>
+
+                    <a href="https://villanosajamaica-cyber.github.io/VillanosaIT24A/todolist.html"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-btn">
+                        View Project
+                    </a>
+
+                </div>
+
+                <!-- Project 2: Campus Map -->
+                <div class="project-card">
+
+                    <div class="project-icon">02</div>
+
+                    <h3>Campus Map</h3>
+
+                    <p>
+                        An interactive campus map that helps users
+                        view and explore locations through a map interface.
+                    </p>
+
+                    <a href="https://villanosajamaica-cyber.github.io/VillanosaIT24A/campus-map.html"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-btn">
+                        View Project
+                    </a>
+
+                </div>
+
+                <!-- Project 3: Weather App -->
+                <div class="project-card">
+
+                    <div class="project-icon">03</div>
+
+                    <h3>Weather App</h3>
+
+                    <p>
+                        A weather application that displays weather
+                        information using an online weather service.
+                    </p>
+
+                    <a href="https://villanosajamaica-cyber.github.io/VillanosaIT24A/weather-app.html"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-btn">
+                        View Project
+                    </a>
+
+                </div>
+
+                <!-- Project 4: OpenWeather Forecast -->
+                <div class="project-card">
+
+                    <div class="project-icon">04</div>
+
+                    <h3>OpenWeather Forecast</h3>
+
+                    <p>
+                        A weather forecast application that presents
+                        weather information to help users check
+                        upcoming weather conditions.
+                    </p>
+
+                    <a href="https://villanosajamaica-cyber.github.io/VillanosaIT24A/weather-forecast.html"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-btn">
+                        View Project
+                    </a>
+
+                </div>
+
+                <!-- Project 5: Weather Map -->
+                <div class="project-card">
+
+                    <div class="project-icon">05</div>
+
+                    <h3>Weather Map</h3>
+
+                    <p>
+                        An interactive weather map that combines
+                        map visualization with weather-related information.
+                    </p>
+
+                    <a href="https://villanosajamaica-cyber.github.io/VillanosaIT24A/weather-map.html"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-btn">
+                        View Project
+                    </a>
+
+                </div>
+
             </div>
 
         </section>
+
+
+        <!-- Personal Projects -->
+        <section class="section skills-section">
+
+            <div class="section-title">
+                <p>MY PERSONAL WORK</p>
+                <h2>Personal Projects</h2>
+            </div>
+
+            <div class="projects-container">
+
+                <!-- Project 1: Computer Repair Job Scheduler -->
+                <div class="project-card">
+
+                    <div class="project-icon">01</div>
+
+                    <h3>Computer Repair Job Scheduler</h3>
+
+                    <p>
+                        A Java application designed to organize
+                        computer repair jobs, manage customer
+                        information, and track repair status.
+                    </p>
+
+                    <a href="https://github.com/villanosajamaica-cyber/Computer-Repair-Job-Scheduler"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-btn">
+                        View Project
+                    </a>
+
+                </div>
+
+                <!-- Project 2: Campus Information System -->
+                <div class="project-card">
+
+                    <div class="project-icon">02</div>
+
+                    <h3>Campus Information System</h3>
+
+                    <p>
+                        A school project that presents campus
+                        information through a simple and
+                        organized website.
+                    </p>
+
+                    <span class="project-status">In Progress</span>
+
+                </div>
+
+                <!-- Project 3: Personal Portfolio Website -->
+                <div class="project-card">
+
+                    <div class="project-icon">03</div>
+
+                    <h3>Personal Portfolio Website</h3>
+
+                    <p>
+                        A personal website that introduces me,
+                        my educational background, skills,
+                        interests, and projects using web technologies.
+                    </p>
+
+                    <a href="index.html"
+                       class="project-btn">
+                        View Website
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
     </main>
+
 
     <!-- Footer -->
     <footer>
@@ -75,5 +250,8 @@
         <p>Made with ♡</p>
     </footer>
 
+    <script src="script.js" defer></script>
+
 </body>
 </html>
+```

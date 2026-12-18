@@ -8,53 +8,114 @@
     <title>My Skills | Jamaica</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <!-- Navigation -->
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="skills.html">Skills</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Jamaica<span>.</span></h2>
 
-    <!-- Skills Content -->
-    <main class="container">
-        <section>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Skills Section -->
+        <section class="section">
 
             <div class="section-title">
                 <p>WHAT I CAN DO</p>
                 <h2>My Skills</h2>
             </div>
 
-            <p>Here are some of the skills I have learned and continue to improve as an IT student.</p>
+            <p style="text-align: center; margin-bottom: 35px;">
+                Here are some of the skills I have learned and
+                continue to improve as an IT student.
+            </p>
 
             <!-- Technical Skills -->
-            <div class="card">
+            <div class="section-title">
                 <h2>Technical Skills</h2>
-                <ul>
-                    <li>Basic HTML and CSS</li>
-                    <li>Java Programming</li>
-                    <li>Basic Git and GitHub</li>
-                    <li>Basic Computer Troubleshooting</li>
-                    <li>Basic Web Development</li>
-                </ul>
             </div>
 
-            <!-- Personal Skills -->
-            <div class="card">
-                <h2>Personal Skills</h2>
-                <ul>
-                    <li>Teamwork and Collaboration</li>
-                    <li>Communication</li>
-                    <li>Creativity</li>
-                    <li>Time Management</li>
-                    <li>Willingness to Learn</li>
-                </ul>
+            <div class="skills-container">
+
+                <div class="skill-card">
+                    <h3>HTML and CSS</h3>
+                    <p>Creating and styling basic web pages.</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Java Programming</h3>
+                    <p>Writing basic Java programs and understanding OOP concepts.</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Git and GitHub</h3>
+                    <p>Managing project files and tracking code changes.</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Computer Troubleshooting</h3>
+                    <p>Performing basic computer troubleshooting.</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Web Development</h3>
+                    <p>Building simple websites using HTML, CSS, and JavaScript.</p>
+                </div>
+
             </div>
 
         </section>
+
+        <!-- Personal Skills -->
+        <section class="section skills-section">
+
+            <div class="section-title">
+                <p>MY PERSONAL STRENGTHS</p>
+                <h2>Personal Skills</h2>
+            </div>
+
+            <div class="skills-container">
+
+                <div class="skill-card">
+                    <h3>Teamwork</h3>
+                    <p>Working and cooperating with other people.</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Communication</h3>
+                    <p>Sharing ideas and listening to others.</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Creativity</h3>
+                    <p>Exploring ideas and expressing myself.</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Time Management</h3>
+                    <p>Organizing tasks and completing them on time.</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Willingness to Learn</h3>
+                    <p>Being open to new knowledge and experiences.</p>
+                </div>
+
+            </div>
+
+        </section>
+
     </main>
 
     <!-- Footer -->
@@ -62,6 +123,8 @@
         <p>© 2026 Jamaica | Personal Portfolio</p>
         <p>Made with ♡</p>
     </footer>
+
+    <script src="script.js" defer></script>
 
 </body>
 </html>

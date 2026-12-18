@@ -7,60 +7,340 @@
 
     <title>Contact Me | Jamaica</title>
 
+    <!-- Main CSS -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Leaflet CSS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+
+    <style>
+        .map-section {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 25px;
+            background: #FFF5F7;
+            border-radius: 15px;
+        }
+
+        .map-section h2 {
+            color: #49343B;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .map-description {
+            text-align: center;
+            color: #49343B;
+            margin-bottom: 20px;
+        }
+
+        /* Map and location list layout */
+        .map-container {
+            display: flex;
+            gap: 15px;
+        }
+
+        /* Location list */
+        #locations {
+            width: 250px;
+            flex-shrink: 0;
+            background: white;
+            border: 2px solid #E8D5A8;
+            border-radius: 12px;
+            padding: 12px;
+        }
+
+        #locations h3 {
+            color: #49343B;
+            margin: 5px 0 12px;
+        }
+
+        .location {
+            padding: 12px;
+            border-bottom: 1px solid #F8E4EA;
+            color: #49343B;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .location:hover {
+            background: #F8E4EA;
+            color: #B68A3A;
+            border-radius: 8px;
+        }
+
+        /* Map */
+        #map {
+            width: 100%;
+            height: 450px;
+            flex: 1;
+            border: 3px solid #C99A3D;
+            border-radius: 15px;
+            z-index: 1;
+        }
+
+        /* Leaflet layer switcher */
+        .leaflet-control-layers {
+            border: 2px solid #C99A3D !important;
+            border-radius: 10px !important;
+            color: #49343B;
+            font-family: Arial, sans-serif;
+        }
+
+        .leaflet-control-layers-expanded {
+            padding: 10px 12px;
+        }
+
+        .contact-info {
+            text-align: center;
+            padding: 40px 15px;
+        }
+
+        .contact-info h1 {
+            color: #49343B;
+            margin-bottom: 15px;
+        }
+
+        .contact-info p {
+            margin: 10px 0;
+        }
+
+        .contact-info a {
+            color: #B68A3A;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .map-error {
+            text-align: center;
+            color: #B96E87;
+            margin-top: 15px;
+        }
+
+        /* Mobile responsive design */
+        @media (max-width: 700px) {
+            .map-section {
+                margin: 20px 10px;
+                padding: 15px;
+            }
+
+            .map-container {
+                flex-direction: column;
+            }
+
+            #locations {
+                width: auto;
+            }
+
+            #map {
+                height: 350px;
+                flex: auto;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
     <!-- Navigation -->
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="skills.html">Skills</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
 
-    <!-- Contact Section -->
-    <main class="container">
-        <section>
+    <main>
 
-            <div class="section-title">
-                <p>LET'S CONNECT</p>
-                <h1>Contact Me</h1>
-            </div>
+        <!-- Contact Information -->
+        <section class="contact-info">
+            <h1>Get in Touch</h1>
 
             <p>
-                Feel free to reach out if you want to connect,
-                ask questions, or learn more about my work.
+                Feel free to contact me through my email.
             </p>
 
-            <!-- Contact Information -->
-            <div class="card">
-                <h2>Get in Touch</h2>
+            <p>
+                Email:
+                <a href="mailto:villanosajamaica@gmail.com">
+                    villanosajamaica@gmail.com
+                </a>
+            </p>
+        </section>
 
-                <p>
-                    Email:
-                    <a href="mailto:villanosajamaica@gmail.com">
-                        villanosajamaica@gmail.com
-                    </a>
-                </p>
+        <!-- Map Section -->
+        <section class="map-section">
 
-                <p>
-                    Thank you for visiting my portfolio!
-                    I hope you enjoyed learning a little about me.
-                </p>
+            <h2>My Location and Nearby Places</h2>
+
+            <p class="map-description">
+                Explore Lingion and important landmarks around
+                Manolo Fortich, Bukidnon.
+            </p>
+
+            <div class="map-container">
+
+                <!-- Location List -->
+                <div id="locations">
+                    <h3>Locations</h3>
+                    <div id="location-list"></div>
+                </div>
+
+                <!-- Map -->
+                <div id="map"></div>
+
             </div>
 
+            <p id="map-error" class="map-error"></p>
+
         </section>
+
     </main>
 
     <!-- Footer -->
     <footer>
-        <p>© 2026 Jamaica | Personal Portfolio</p>
-        <p>Made with ♡</p>
+        <p>
+            &copy; 2026 Jamaica S. Villanosa.
+            All Rights Reserved.
+        </p>
     </footer>
 
-    <!-- JavaScript -->
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script>
+
+        // Initialize the Leaflet map
+        const map = L.map('map').setView(
+            [8.41875674212889, 124.88892209335167],
+            16
+        );
+
+        // OpenStreetMap Layer
+        const openStreetMap = L.tileLayer(
+            'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+            {
+                maxZoom: 19,
+                attribution:
+                    '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+            }
+        );
+
+        // Satellite Layer
+        const satellite = L.tileLayer(
+            'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+            {
+                maxZoom: 19,
+                attribution:
+                    'Tiles &copy; Esri, Maxar, Earthstar Geographics, and GIS User Community'
+            }
+        );
+
+        // Set OpenStreetMap as the default map
+        openStreetMap.addTo(map);
+
+        // Add map layer switcher
+        const baseMaps = {
+            "Street Map": openStreetMap,
+            "Satellite View": satellite
+        };
+
+        L.control.layers(baseMaps, null, {
+            position: 'topright'
+        }).addTo(map);
+
+
+        // Load locations from JSON file
+        function initMap(mapDataUrl) {
+
+            fetch(mapDataUrl)
+
+                .then(response => {
+
+                    if (!response.ok) {
+                        throw new Error('Unable to load locations.json');
+                    }
+
+                    return response.json();
+
+                })
+
+                .then(locations => {
+
+                    // Check if there are exactly 10 locations
+                    if (!Array.isArray(locations) || locations.length !== 10) {
+                        throw new Error(
+                            'locations.json must contain exactly 10 locations.'
+                        );
+                    }
+
+                    // Render location pins
+                    locations.forEach(location => {
+
+                        const coordinates = [
+                            location.lat,
+                            location.lng
+                        ];
+
+                        // Create marker
+                        const marker = L.marker(coordinates).addTo(map);
+
+                        // Create popup
+                        marker.bindPopup(`
+                            <b>${location.title}</b><br>
+                            ${location.name}
+                        `);
+
+                        // Create location list item
+                        const item = document.createElement('div');
+
+                        item.className = 'location';
+                        item.textContent = location.title;
+
+                        document
+                            .getElementById('location-list')
+                            .appendChild(item);
+
+                        // Fly to location when clicked
+                        item.onclick = () => {
+
+                            map.flyTo(coordinates, 17);
+
+                            marker.openPopup();
+
+                        };
+
+                    });
+
+                })
+
+                .catch(error => {
+
+                    console.error('Map Error:', error);
+
+                    document.getElementById('map-error').textContent =
+                        'Unable to load locations. Please check locations.json and try again.';
+
+                });
+
+        }
+
+        // Run the map function
+        initMap('locations.json');
+
+    </script>
+
+    <!-- Main JavaScript -->
     <script src="script.js"></script>
 
 </body>

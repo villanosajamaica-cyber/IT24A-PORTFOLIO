@@ -1,0 +1,63 @@
+
+[
+    {
+        "name": "Zone 11, Barangay Lingion, Manolo Fortich, Bukidnon",
+        "title": "Home",
+        "lat": 8.41807,
+        "lng": 124.88895
+    },
+    {
+        "name": "Lingion Elementary School",
+        "title": "School",
+        "lat": 8.40125,
+        "lng": 124.88725
+    },
+    {
+        "name": "Manolo Fortich Municipal Hall",
+        "title": "Municipal Hall",
+        "lat": 8.37173,
+        "lng": 124.85643
+    },
+    {
+        "name": "Manolo Fortich Police Station",
+        "title": "Police Station",
+        "lat": 8.36954,
+        "lng": 124.86806
+    },
+    {
+        "name": "Manolo Fortich Fire Station",
+        "title": "Fire Station",
+        "lat": 8.36935,
+        "lng": 124.86795
+    },
+    {
+        "name": "Manolo Fortich Gymnasium",
+        "title": "Gymnasium",
+        "lat": 8.36842,
+        "lng": 124.86674
+    },
+    {
+        "name": "Manolo Fortich Municipal Plaza",
+        "title": "Municipal Plaza",
+        "lat": 8.36828,
+        "lng": 124.86633
+    },
+    {
+        "name": "Manolo Fortich Public Market",
+        "title": "Public Market",
+        "lat": 8.36571,
+        "lng": 124.86500
+    },
+    {
+        "name": "Manolo Fortich Legislative Building",
+        "title": "Legislative Building",
+        "lat": 8.36727,
+        "lng": 124.86451
+    },
+    {
+         "name": "San Vicente Ferrer Chapel, Lingion",
+         "title": "Church",
+         "lat": 8.41920,
+         "lng": 124.89047
+    }
+]
