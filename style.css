@@ -343,6 +343,76 @@ header {
 }
 
 /* =====================================
+   CONTACT PAGE INFORMATION
+===================================== */
+
+.contact-info {
+    text-align: center;
+    padding: 50px 15px;
+}
+
+.contact-info h1 {
+    color: #49343B;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    margin: 12px 0;
+}
+
+/* =====================================
+   CONTACT PAGE BUTTONS
+===================================== */
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.contact-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 25px;
+    background-color: #D99AAF;
+    color: white !important;
+    text-decoration: none !important;
+    border: 2px solid #D99AAF;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.contact-btn:hover {
+    background-color: #B77C91;
+    border-color: #B77C91;
+    color: white !important;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(183, 124, 145, 0.25);
+}
+
+.secondary-btn {
+    background-color: transparent;
+    color: #B77C91 !important;
+}
+
+.secondary-btn:hover {
+    background-color: #B77C91;
+    color: white !important;
+}
+
+.contact-email {
+    color: #49343B;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+/* =====================================
    FOOTER
 ===================================== */
 
@@ -480,7 +550,8 @@ body > nav a:hover {
 
 .button:focus-visible,
 .nav-links a:focus-visible,
-.project-btn:focus-visible {
+.project-btn:focus-visible,
+.contact-btn:focus-visible {
     outline: 3px solid #C99A3D;
     outline-offset: 4px;
 }
@@ -594,5 +665,541 @@ body > nav a:hover {
 
     .hero-buttons {
         justify-content: center;
+    }
+
+    .contact-buttons {
+        flex-direction: column;
+        padding: 0 15px;
+    }
+
+    .contact-btn {
+        width: 100%;
+        max-width: 280px;
+    }
+}
+
+/* =====================================
+   CONTACT PAGE - PROFESSIONAL LAYOUT
+===================================== */
+
+/* PREVENT HORIZONTAL OVERFLOW */
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+main {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* =====================================
+   CONTACT NAVIGATION BAR
+===================================== */
+
+header .navbar {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+header .logo {
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+header .nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+header .nav-links li {
+    list-style: none;
+}
+
+header .nav-links a {
+    display: inline-block;
+    color: #49343B;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 8px 0;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+header .nav-links a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #D99AAF;
+    transition: width 0.3s ease;
+}
+
+header .nav-links a:hover,
+header .nav-links a.active {
+    color: #B77C91;
+}
+
+header .nav-links a:hover::after,
+header .nav-links a.active::after {
+    width: 100%;
+}
+
+/* =====================================
+   CONTACT INFORMATION SECTION
+===================================== */
+
+.contact-info {
+    width: 100%;
+    padding: 85px 20px 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #FFF5F7,
+        #F8E4EA
+    );
+}
+
+.contact-content {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.contact-label {
+    color: #B77C91;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.contact-content h1 {
+    color: #49343B;
+    font-size: 46px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.contact-description {
+    max-width: 600px;
+    margin: 0 auto;
+    color: #705B63;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* =====================================
+   CONTACT BUTTONS
+===================================== */
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px auto 22px;
+}
+
+.contact-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    min-width: 190px;
+    padding: 14px 25px;
+    background-color: #D99AAF;
+    color: white !important;
+    text-decoration: none !important;
+    border: 2px solid #D99AAF;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.contact-btn span {
+    font-size: 17px;
+}
+
+.contact-btn:hover {
+    background-color: #B77C91;
+    border-color: #B77C91;
+    color: white !important;
+    transform: translateY(-4px);
+    box-shadow: 0 7px 18px rgba(183, 124, 145, 0.25);
+}
+
+.secondary-btn {
+    background-color: transparent;
+    color: #B77C91 !important;
+}
+
+.secondary-btn:hover {
+    background-color: #B77C91;
+    border-color: #B77C91;
+    color: white !important;
+}
+
+.contact-email {
+    color: #705B63;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+.contact-email span {
+    color: #B77C91;
+    margin-right: 5px;
+}
+
+/* =====================================
+   MAP SECTION
+===================================== */
+
+.map-section {
+    width: calc(100% - 40px);
+    max-width: 1150px;
+    margin: 65px auto;
+    padding: 35px;
+    background-color: #FFFFFF;
+    border: 1px solid #F0DCE3;
+    border-radius: 22px;
+    box-shadow: 0 8px 30px rgba(73, 52, 59, 0.07);
+}
+
+.map-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+.map-label {
+    color: #B77C91;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.map-heading h2 {
+    color: #49343B;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.map-description {
+    color: #705B63;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* =====================================
+   MAP AND LOCATION LIST
+===================================== */
+
+.map-container {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 20px;
+    width: 100%;
+    align-items: stretch;
+}
+
+/* =====================================
+   LOCATION SIDEBAR
+===================================== */
+
+#locations {
+    width: 100%;
+    min-width: 0;
+    background-color: #FFF9FA;
+    border: 1px solid #F0DCE3;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+#locations h3 {
+    color: #49343B;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.location-description {
+    color: #8A747C;
+    font-size: 12px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+/* LOCATION BUTTONS */
+
+#location-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.location {
+    display: block;
+    width: 100%;
+    padding: 11px 13px;
+    background-color: white;
+    color: #49343B;
+    border: 1px solid #F0DCE3;
+    border-radius: 9px;
+    text-align: left;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.location:hover,
+.location:focus-visible {
+    background-color: #F8E4EA;
+    color: #A65F79;
+    border-color: #D99AAF;
+    transform: translateX(3px);
+    outline: none;
+}
+
+/* =====================================
+   LEAFLET MAP
+===================================== */
+
+#map {
+    width: 100%;
+    min-width: 0;
+    height: 480px;
+    border: 2px solid #E8D5A8;
+    border-radius: 15px;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.leaflet-control-layers {
+    border: 1px solid #E8D5A8 !important;
+    border-radius: 10px !important;
+    color: #49343B;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 2px 10px rgba(73, 52, 59, 0.12) !important;
+}
+
+.leaflet-control-layers-expanded {
+    padding: 10px 12px;
+}
+
+.leaflet-popup-content-wrapper {
+    border-radius: 10px;
+}
+
+.leaflet-popup-content {
+    color: #49343B;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* MAP ERROR */
+.map-error {
+    text-align: center;
+    color: #B96E87;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* =====================================
+   CONTACT FOOTER
+===================================== */
+
+body > footer {
+    width: 100%;
+    margin-top: 50px;
+}
+
+/* =====================================
+   TABLET RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 900px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    header .navbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    header .nav-links {
+        gap: 20px;
+    }
+
+    .contact-info {
+        padding: 70px 20px;
+    }
+
+    .map-section {
+        padding: 25px;
+    }
+
+    .map-container {
+        grid-template-columns: 220px minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    #map {
+        height: 430px;
+    }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    header .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    header .logo {
+        font-size: 25px;
+    }
+
+    header .nav-links {
+        width: 100%;
+        justify-content: center;
+        gap: 8px 17px;
+    }
+
+    header .nav-links a {
+        font-size: 13px;
+        padding: 5px 0;
+    }
+
+    .contact-info {
+        padding: 60px 18px;
+    }
+
+    .contact-content h1 {
+        font-size: 34px;
+    }
+
+    .contact-description {
+        font-size: 14px;
+    }
+
+    .contact-buttons {
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .contact-btn {
+        width: 100%;
+        max-width: 280px;
+        padding: 13px 20px;
+    }
+
+    .map-section {
+        width: calc(100% - 24px);
+        margin: 35px auto;
+        padding: 20px 15px;
+        border-radius: 16px;
+    }
+
+    .map-heading h2 {
+        font-size: 24px;
+    }
+
+    .map-description {
+        font-size: 13px;
+    }
+
+    .map-container {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    #locations {
+        padding: 15px;
+    }
+
+    #location-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .location {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    #map {
+        width: 100%;
+        height: 350px;
+    }
+
+    body > footer {
+        margin-top: 30px;
+        padding: 20px 12px;
+        font-size: 13px;
+    }
+}
+
+/* =====================================
+   SMALL MOBILE SCREENS
+===================================== */
+
+@media (max-width: 360px) {
+
+    header .nav-links {
+        gap: 8px 12px;
+    }
+
+    header .nav-links a {
+        font-size: 12px;
+    }
+
+    .contact-content h1 {
+        font-size: 29px;
+    }
+
+    #location-list {
+        grid-template-columns: 1fr;
+    }
+
+    #map {
+        height: 300px;
     }
 }
